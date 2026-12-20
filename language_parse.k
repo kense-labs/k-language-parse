@@ -1,7 +1,7 @@
 namespace language_parse;
 
 import std;
-import .internal.core;
+import .internal.language_parse_core;
 
 struct DepTree {
     ok:       bool    = false,
@@ -28,7 +28,7 @@ fn parse_sentence(pos_tags: const i64[:]) -> DepTree {
             return DepTree { ok: false, rc: 2, .. };
         }
     }
-    let root = core::find_root(pos_tags, n);
+    let root = language_parse_core::find_root(pos_tags, n);
     var out = DepTree { ok: true, rc: 0, len: n, root_idx: root, .. };
     for i in 0..n {
         if i == root {

@@ -1,4 +1,4 @@
-namespace core;
+namespace language_parse_core;
 
 import std;
 
