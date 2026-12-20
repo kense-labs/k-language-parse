@@ -1,6 +1,6 @@
 # k-language-parse
 
-K1753 · 依存句法分析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1753 · 依存句法分析 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 确定性依存句法树构建器，依据词性序列定位主谓根节点并将所有修饰成分挂载为无环单根依存树。
 
@@ -11,7 +11,7 @@ K1753 · 依存句法分析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import language_parse;`：
 
 ```sh
-k add kense-labs/k-language-parse --version "^0.1.0"
+k add kense-labs/k-language-parse --version "^0.1.1"
 k lock
 k audit
 ```
