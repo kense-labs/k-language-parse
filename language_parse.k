@@ -11,14 +11,14 @@ struct DepTree {
     heads:    i64[16] = [-1; 16],
 }
 
-fn parse_diagnostic(rc: i64) -> const u8[:] {
+inline fn parse_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid sentence length (1..16)"; }
     return "invalid POS tag code (expect 1..4)";
 }
 
 // pos_tags: 1=NUM, 2=ADV, 3=VERB, 4=NOUN
-fn parse_sentence(pos_tags: const i64[:]) -> DepTree {
+inline fn parse_sentence(pos_tags: const i64[:]) -> DepTree {
     let n = pos_tags.len;
     if n < 1 || n > 16 {
         return DepTree { ok: false, rc: 1, .. };
